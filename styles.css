@@ -1,0 +1,103 @@
+body{
+    background-color: black;
+    color: white;
+}
+.auth-container{
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+input{
+    background-color: rgb(27, 26, 25);
+    padding: 10px;
+    width: 250px;
+    height: 15px;
+    border: 1.5px; 
+    border-radius: 7px;
+    color: white;
+}
+input::placeholder{
+    color: gray;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+button{
+    background-color: rgb(61, 80, 206);
+    height: 32px;
+    font-size: 10px;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+.fb-login{
+    display: flex;
+    align-items: center;
+   }
+.fb-login-link{
+     color: rgb(57, 157, 245);
+     text-decoration: none;
+
+}   
+img{
+    font-size: small;
+}
+.divider{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+hr{
+    width: 100px;
+    border:0.1px solid  rgba(101, 101, 101, 0.604); 
+
+}
+.or{
+    font-size: 12px;
+}
+.sign-in{
+    font: 50px;
+    text-decoration: none;
+    color: rgba(71, 117, 232, 0.812);
+}
+.app-links{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.logo{
+    font-family: "instagram-font";
+    font-weight: lighter;
+}
+@font-face {
+    font-family: "instagram-font";
+    src:url("assets/fonts/Fontspring-DEMO-blue_vinyl_regular_ps_ot.otf") ;
+}
+.footer-links{
+    display: flex;
+    gap: 10px;
+    font-size: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.copyright{
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+}
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+@media (max-width: 700px) {
+    .hero{
+        display: none;
+    }
+}
